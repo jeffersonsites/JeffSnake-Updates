@@ -1,11 +1,11 @@
 {
-  "version": "1.3.0",
-  "versionCode": 4,
+  "version": "1.4.0",
+  "versionCode": 5,
   "minimumVersionCode": 3,
-  "notes": "Carregamento mais legível com dicas e tempo mínimo de 6 segundos; controle com posição esquerda/direita salva; arena adaptativa sem faixas pretas; ícones SVG nas cenas da história; vibração nativa aprimorada com teste nas configurações; três níveis gráficos com resolução, iluminação e efeitos distintos. Atualização opcional.",
+  "notes": "Tela de fim de jogo inspirada na edição PC, com pontos, recorde e fase; som de derrota reproduzido a partir da forma de onda original do PC; efeito de maçã mais alto; cobra animada em zig-zag no carregamento; créditos JS Dev com acesso ao Instagram no menu inicial. Atualização opcional.",
   "packageId": "com.jsdev.jeffsnake",
   "certificateSha256": "d4fa442349d0c6206d43571003945f7cce3649c30e801c3bcb438feb07ccac7d",
-  "size": 10061918,
-  "sha256": "81d3cbc67bece18d47fe24a8e4fd367bfcde91a71964ee29534edc257f9ae031",
-  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.3.0/JEFF-SNAKE-Mobile-1.3.0.apk"
+  "size": 10066014,
+  "sha256": "260d7d79c0d903bbd98db2172dfdac2c07dbb2d68a2bed7b870b7705d8aec65d",
+  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.4.0/JEFF-SNAKE-Mobile-1.4.0.apk"
 }
