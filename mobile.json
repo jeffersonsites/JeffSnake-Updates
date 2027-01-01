@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "versionCode": 3,
+  "version": "1.3.0",
+  "versionCode": 4,
   "minimumVersionCode": 3,
-  "notes": "Update Center integrado, download com validação de integridade, assinatura permanente e backup do progresso.",
+  "notes": "Carregamento mais legível com dicas e tempo mínimo de 6 segundos; controle com posição esquerda/direita salva; arena adaptativa sem faixas pretas; ícones SVG nas cenas da história; vibração nativa aprimorada com teste nas configurações; três níveis gráficos com resolução, iluminação e efeitos distintos. Atualização opcional.",
   "packageId": "com.jsdev.jeffsnake",
   "certificateSha256": "d4fa442349d0c6206d43571003945f7cce3649c30e801c3bcb438feb07ccac7d",
   "size": 10061918,
-  "sha256": "ed4ccfab8bcddb1387c0e11543538ebc0327637300367953356e0847b6aac649",
-  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.2.0/JEFF-SNAKE-Mobile-1.2.0.apk"
+  "sha256": "81d3cbc67bece18d47fe24a8e4fd367bfcde91a71964ee29534edc257f9ae031",
+  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.3.0/JEFF-SNAKE-Mobile-1.3.0.apk"
 }
