@@ -1,0 +1,11 @@
+{
+  "version": "1.2.0",
+  "versionCode": 3,
+  "minimumVersionCode": 3,
+  "notes": "Update Center integrado, download com validação de integridade, assinatura permanente e backup do progresso.",
+  "packageId": "com.jsdev.jeffsnake",
+  "certificateSha256": "d4fa442349d0c6206d43571003945f7cce3649c30e801c3bcb438feb07ccac7d",
+  "size": 10061918,
+  "sha256": "ed4ccfab8bcddb1387c0e11543538ebc0327637300367953356e0847b6aac649",
+  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.2.0/JEFF-SNAKE-Mobile-1.2.0.apk"
+}
