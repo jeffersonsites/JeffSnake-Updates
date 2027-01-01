@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "versionCode": 5,
+  "version": "1.4.1",
+  "versionCode": 6,
   "minimumVersionCode": 3,
-  "notes": "Tela de fim de jogo inspirada na edição PC, com pontos, recorde e fase; som de derrota reproduzido a partir da forma de onda original do PC; efeito de maçã mais alto; cobra animada em zig-zag no carregamento; créditos JS Dev com acesso ao Instagram no menu inicial. Atualização opcional.",
+  "notes": "Correção de compatibilidade do Update Center com Android 9, 10, 11 e versões recentes: leitura alternativa do certificado, validação do APK após renomeação, tratamento de conexão e instalação, códigos de diagnóstico e acesso ao download oficial. Mesma assinatura e progresso preservado. Atualização opcional.",
   "packageId": "com.jsdev.jeffsnake",
   "certificateSha256": "d4fa442349d0c6206d43571003945f7cce3649c30e801c3bcb438feb07ccac7d",
   "size": 10066014,
-  "sha256": "260d7d79c0d903bbd98db2172dfdac2c07dbb2d68a2bed7b870b7705d8aec65d",
-  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.4.0/JEFF-SNAKE-Mobile-1.4.0.apk"
+  "sha256": "94b3ac3cde47fa519ba27108b6558283d3d92109be29cc413c6c2b4114c265c6",
+  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.4.1/JEFF-SNAKE-Mobile-1.4.1.apk"
 }
