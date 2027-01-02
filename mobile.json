@@ -1,11 +1,11 @@
 {
-  "version": "1.7.2",
-  "versionCode": 11,
+  "version": "1.8.0",
+  "versionCode": 12,
   "minimumVersionCode": 8,
-  "notes": "Studio e Loja Esmeralda: prévia animada em tempo real de cores, acessórios e rastros premium, inclusive recompensas lendárias bloqueadas. Experimente antes de comprar sem alterar o progresso ou equipar itens. Notificações locais opcionais e silenciosas: após três dias sem jogar, no máximo uma por semana, em horário diurno, com controle nas configurações. Preserva as correções do Rei das Sombras, a Owner Edition e o mínimo obrigatório 1.6.0.",
+  "notes": "Reino Esmeralda: mapa interativo com 12 territórios e domínio das Sombras, expedições independentes, baús secretos exclusivos da História, perfil personalizável com XP e níveis, dez missões permanentes com recompensas, seis animações especiais (cinco compráveis e uma conquistada em baús) com prévia ao vivo. Progresso anterior preservado. Atualização opcional para 1.6.0 ou superior.",
   "packageId": "com.jsdev.jeffsnake",
   "certificateSha256": "d4fa442349d0c6206d43571003945f7cce3649c30e801c3bcb438feb07ccac7d",
-  "size": 13726683,
-  "sha256": "86b3b1413904c18352ec3e83b39a455853b68b59fc79d87022f643a96ecedb56",
-  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.7.2/JEFF-SNAKE-Mobile-1.7.2.apk"
+  "size": 13735026,
+  "sha256": "7146dcabd2493b644e1acbd28bf8edc124ff87d243b18a2d44329d50e0234cdc",
+  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.8.0/JEFF-SNAKE-Mobile-1.8.0.apk"
 }
