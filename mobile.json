@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "versionCode": 7,
-  "minimumVersionCode": 3,
-  "notes": "Studio ampliado: 40 cores clássicas (16 novas) e 12 cores premium animadas, incluindo RGB Spectrum, Cyber RGB, Aurora Boreal, Fogo Solar, Gelo Cósmico, Galáxia, Ouro Vivo, Plasma Violeta, Esmeralda Real, Rubi Ardente, Oceano Elétrico e Pérola Iridescente. Efeitos de cor, brilho e reflexos na cobra durante o jogo, prévia ao vivo e preferências salvas. Mantém acessórios, skins, progresso e Update Center. Atualização opcional.",
+  "version": "1.6.0",
+  "versionCode": 8,
+  "minimumVersionCode": 8,
+  "notes": "ATUALIZAÇÃO OBRIGATÓRIA — Loja Esmeralda: moedas conquistadas durante partidas, acessórios e cores premium bloqueados até a compra, 10 rastros animados desbloqueáveis, saldo e recompensas no jogo. 100 moedas iniciais. Recordes, conquistas e progresso de campanha mantidos. Itens premium equipados anteriormente voltam a ficar bloqueados até serem comprados. Sem dinheiro real.",
   "packageId": "com.jsdev.jeffsnake",
   "certificateSha256": "d4fa442349d0c6206d43571003945f7cce3649c30e801c3bcb438feb07ccac7d",
-  "size": 10070110,
-  "sha256": "152763b3bb306677e0705e36994e4df692b93c0ec09a337ff4751bf3d0166860",
-  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.5.0/JEFF-SNAKE-Mobile-1.5.0.apk"
+  "size": 10074206,
+  "sha256": "1d7bedff416680a97f151c90eec1afd0c89443b4aeceec459ee138c39cd995c0",
+  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.6.0/JEFF-SNAKE-Mobile-1.6.0.apk"
 }
