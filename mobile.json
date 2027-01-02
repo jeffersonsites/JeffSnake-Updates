@@ -1,11 +1,11 @@
 {
-  "version": "1.4.1",
-  "versionCode": 6,
+  "version": "1.5.0",
+  "versionCode": 7,
   "minimumVersionCode": 3,
-  "notes": "Correção de compatibilidade do Update Center com Android 9, 10, 11 e versões recentes: leitura alternativa do certificado, validação do APK após renomeação, tratamento de conexão e instalação, códigos de diagnóstico e acesso ao download oficial. Mesma assinatura e progresso preservado. Atualização opcional.",
+  "notes": "Studio ampliado: 40 cores clássicas (16 novas) e 12 cores premium animadas, incluindo RGB Spectrum, Cyber RGB, Aurora Boreal, Fogo Solar, Gelo Cósmico, Galáxia, Ouro Vivo, Plasma Violeta, Esmeralda Real, Rubi Ardente, Oceano Elétrico e Pérola Iridescente. Efeitos de cor, brilho e reflexos na cobra durante o jogo, prévia ao vivo e preferências salvas. Mantém acessórios, skins, progresso e Update Center. Atualização opcional.",
   "packageId": "com.jsdev.jeffsnake",
   "certificateSha256": "d4fa442349d0c6206d43571003945f7cce3649c30e801c3bcb438feb07ccac7d",
-  "size": 10066014,
-  "sha256": "94b3ac3cde47fa519ba27108b6558283d3d92109be29cc413c6c2b4114c265c6",
-  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.4.1/JEFF-SNAKE-Mobile-1.4.1.apk"
+  "size": 10070110,
+  "sha256": "152763b3bb306677e0705e36994e4df692b93c0ec09a337ff4751bf3d0166860",
+  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.5.0/JEFF-SNAKE-Mobile-1.5.0.apk"
 }
