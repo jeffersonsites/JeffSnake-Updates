@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
-  "versionCode": 8,
+  "version": "1.7.0",
+  "versionCode": 9,
   "minimumVersionCode": 8,
-  "notes": "ATUALIZAÇÃO OBRIGATÓRIA — Loja Esmeralda: moedas conquistadas durante partidas, acessórios e cores premium bloqueados até a compra, 10 rastros animados desbloqueáveis, saldo e recompensas no jogo. 100 moedas iniciais. Recordes, conquistas e progresso de campanha mantidos. Itens premium equipados anteriormente voltam a ficar bloqueados até serem comprados. Sem dinheiro real.",
+  "notes": "Ascensão das Sombras: terceira campanha independente, três arenas exclusivas, diálogos ilustrados, cinco trilhas originais sintetizadas, Rei das Sombras com três formas, orbes, ondas, serpentes invocadas, selos de impacto e corrupção da arena. Colete 30 maçãs de luz. Fácil: três vidas e checkpoints; Hardcore: uma vida. Primeira vitória concede 1.000 moedas, Coroa das Sombras e Essência Sombria. Atualização opcional para quem já está na 1.6.0.",
   "packageId": "com.jsdev.jeffsnake",
   "certificateSha256": "d4fa442349d0c6206d43571003945f7cce3649c30e801c3bcb438feb07ccac7d",
-  "size": 10074206,
-  "sha256": "1d7bedff416680a97f151c90eec1afd0c89443b4aeceec459ee138c39cd995c0",
-  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.6.0/JEFF-SNAKE-Mobile-1.6.0.apk"
+  "size": 13718355,
+  "sha256": "162e14b46d90224f13ff8feafd522e5db52e2fa8aba189e444f0cf9852ee6a7c",
+  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.7.0/JEFF-SNAKE-Mobile-1.7.0.apk"
 }
