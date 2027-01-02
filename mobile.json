@@ -1,11 +1,11 @@
 {
-  "version": "1.7.0",
-  "versionCode": 9,
+  "version": "1.7.1",
+  "versionCode": 10,
   "minimumVersionCode": 8,
-  "notes": "Ascensão das Sombras: terceira campanha independente, três arenas exclusivas, diálogos ilustrados, cinco trilhas originais sintetizadas, Rei das Sombras com três formas, orbes, ondas, serpentes invocadas, selos de impacto e corrupção da arena. Colete 30 maçãs de luz. Fácil: três vidas e checkpoints; Hardcore: uma vida. Primeira vitória concede 1.000 moedas, Coroa das Sombras e Essência Sombria. Atualização opcional para quem já está na 1.6.0.",
+  "notes": "Correções da Ascensão das Sombras: HUD compacto do Rei fora da arena, avisos de ataque fora do mapa, conquista lendária Conquistador das Sombras com emblema exclusivo, partículas e som de vitória; reconhecimento retroativo de quem já venceu. Owner Edition: leitura robusta do ZIP privado, mantendo validação de assinatura e integridade. Atualização opcional para 1.6.0 ou superior.",
   "packageId": "com.jsdev.jeffsnake",
   "certificateSha256": "d4fa442349d0c6206d43571003945f7cce3649c30e801c3bcb438feb07ccac7d",
-  "size": 13718355,
-  "sha256": "162e14b46d90224f13ff8feafd522e5db52e2fa8aba189e444f0cf9852ee6a7c",
-  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.7.0/JEFF-SNAKE-Mobile-1.7.0.apk"
+  "size": 13722531,
+  "sha256": "4bcb13e573e3771c4077bd6957596d37f54e74378443be9588e18cfbd432a91b",
+  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.7.1/JEFF-SNAKE-Mobile-1.7.1.apk"
 }
