@@ -1,11 +1,11 @@
 {
-  "version": "1.7.1",
-  "versionCode": 10,
+  "version": "1.7.2",
+  "versionCode": 11,
   "minimumVersionCode": 8,
-  "notes": "Correções da Ascensão das Sombras: HUD compacto do Rei fora da arena, avisos de ataque fora do mapa, conquista lendária Conquistador das Sombras com emblema exclusivo, partículas e som de vitória; reconhecimento retroativo de quem já venceu. Owner Edition: leitura robusta do ZIP privado, mantendo validação de assinatura e integridade. Atualização opcional para 1.6.0 ou superior.",
+  "notes": "Studio e Loja Esmeralda: prévia animada em tempo real de cores, acessórios e rastros premium, inclusive recompensas lendárias bloqueadas. Experimente antes de comprar sem alterar o progresso ou equipar itens. Notificações locais opcionais e silenciosas: após três dias sem jogar, no máximo uma por semana, em horário diurno, com controle nas configurações. Preserva as correções do Rei das Sombras, a Owner Edition e o mínimo obrigatório 1.6.0.",
   "packageId": "com.jsdev.jeffsnake",
   "certificateSha256": "d4fa442349d0c6206d43571003945f7cce3649c30e801c3bcb438feb07ccac7d",
-  "size": 13722531,
-  "sha256": "4bcb13e573e3771c4077bd6957596d37f54e74378443be9588e18cfbd432a91b",
-  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.7.1/JEFF-SNAKE-Mobile-1.7.1.apk"
+  "size": 13726683,
+  "sha256": "86b3b1413904c18352ec3e83b39a455853b68b59fc79d87022f643a96ecedb56",
+  "url": "https://github.com/jeffersonsites/JeffSnake-Updates/releases/download/mobile-v1.7.2/JEFF-SNAKE-Mobile-1.7.2.apk"
 }
